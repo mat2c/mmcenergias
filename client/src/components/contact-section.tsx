@@ -79,7 +79,7 @@ export default function ContactSection() {
     {
       icon: Phone,
       title: "Teléfono",
-      content: "+34 XXX XXX XXX",
+      content: "+34 644 433 600",
       color: "tech-blue"
     },
     {
