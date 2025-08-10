@@ -1,15 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Award, Users, Target, CheckCircle } from "lucide-react";
+import { Award, Users, Target } from "lucide-react";
 
 export default function AboutSection() {
-  const qualifications = [
-    "Graduado en Ciencias de la Computación",
-    "Más de 20 años en telecomunicaciones e IT", 
-    "Certificaciones Microsoft Azure y Security",
-    "Certificado en Instalaciones de Baja Tensión",
-    "Google Project Management Certificate",
-    "Cisco CCNA y Nokia Siemens Networks"
-  ];
 
   const expertise = [
     {
@@ -56,20 +48,11 @@ export default function AboutSection() {
                 energética, ofreciendo soluciones integrales para el hogar.
               </p>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                Profesional orientado a la resolución de problemas, con capacidad demostrada para 
-                trabajar bajo presión y liderar proyectos complejos. Experiencia en empresas líderes 
-                del sector tecnológico y energético.
+                Profesional orientado a la resolución de problemas y líder en proyectos complejos. 
+                Experiencia en empresas líderes del sector tecnológico y energético. Certificado en 
+                instalaciones eléctricas de baja tensión, garantizando trabajos seguros y conforme 
+                a normativa.
               </p>
-              
-              <h4 className="text-lg font-semibold text-neutral-dark mb-4">Certificaciones y Formación:</h4>
-              <div className="grid grid-cols-1 gap-2">
-                {qualifications.map((qual, index) => (
-                  <div key={index} className="flex items-center">
-                    <CheckCircle className="h-4 w-4 text-energy-green mr-3 flex-shrink-0" />
-                    <span className="text-gray-600 text-sm">{qual}</span>
-                  </div>
-                ))}
-              </div>
             </CardContent>
           </Card>
 

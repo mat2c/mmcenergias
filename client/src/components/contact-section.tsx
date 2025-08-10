@@ -79,13 +79,13 @@ export default function ContactSection() {
     {
       icon: Phone,
       title: "Teléfono",
-      content: "+34 644 433 600",
+      content: "+34 644 43 36 00",
       color: "tech-blue"
     },
     {
       icon: Mail,
       title: "Email", 
-      content: "mmoavro@gmail.com",
+      content: "info@mmcenergias.com",
       color: "energy-green"
     },
     {

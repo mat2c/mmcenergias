@@ -7,6 +7,11 @@ MMC Energías is a Spanish renewable energy and IT solutions company website bui
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Contact email: info@mmcenergias.com (needs configuration)
+Contact phone: +34 644 43 36 00
+Business location: Alcoy, Alicante (03803)
+Operating areas: Alicante and province
+Professional profile emphasis: Electrical installations certification, avoid pressure-related mentions
 
 ## System Architecture
 
