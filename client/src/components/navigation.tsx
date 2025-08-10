@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "wouter";
+import logoPath from "@assets/logommc_v2_1754856807742.png";
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -48,9 +49,16 @@ export default function Navigation() {
           <div className="flex items-center">
             <div className="flex-shrink-0">
               <Link href="/">
-                <h1 className="text-2xl font-bold text-energy-green cursor-pointer">
-                  MMC Energías
-                </h1>
+                <div className="flex items-center cursor-pointer">
+                  <img 
+                    src={logoPath} 
+                    alt="MMC Energías" 
+                    className="h-10 w-10 mr-3"
+                  />
+                  <h1 className="text-2xl font-bold text-energy-green">
+                    MMC Energías
+                  </h1>
+                </div>
               </Link>
             </div>
           </div>

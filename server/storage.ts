@@ -30,7 +30,7 @@ export class MemStorage implements IStorage {
         description: "Sistema fotovoltaico de 6kW para vivienda unifamiliar con 20 paneles solares monocristalinos. Reducción del 85% en la factura eléctrica y retorno de inversión en 6 años.",
         category: "energia-solar",
         location: "Castellón, España",
-        imageUrl: "https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "@assets/IMG_20191108_185919699_1754856850192.jpg",
         createdAt: new Date(),
       },
       {
@@ -39,7 +39,7 @@ export class MemStorage implements IStorage {
         description: "Instalación de sistema de baterías de litio de 10kWh para autoconsumo nocturno. Incluye inversor híbrido y sistema de gestión inteligente de energía.",
         category: "almacenamiento",
         location: "Valencia, España",
-        imageUrl: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "@assets/2015-08-22 20.01.45_1754857016184.jpg",
         createdAt: new Date(),
       },
       {
@@ -48,7 +48,7 @@ export class MemStorage implements IStorage {
         description: "Sistema de calentamiento solar para piscina de 40m² con colectores solares térmicos. Mantiene temperatura ideal durante 8 meses al año sin costos adicionales.",
         category: "solar-termica",
         location: "Alicante, España",
-        imageUrl: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "@assets/2014-11-16 11.43.36_1754856952309.jpg",
         createdAt: new Date(),
       },
       {
@@ -57,7 +57,7 @@ export class MemStorage implements IStorage {
         description: "Instalación de sistema geotérmico con intercambiador de calor subterráneo para climatización eficiente. Reduce costos de refrigeración en un 70%.",
         category: "geotermica",
         location: "Castellón, España",
-        imageUrl: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "@assets/IMG_20160820_124506080_HDR_1754857084439.jpg",
         createdAt: new Date(),
       },
       {
