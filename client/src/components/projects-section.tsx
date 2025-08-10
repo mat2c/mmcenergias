@@ -67,8 +67,8 @@ export default function ProjectsSection() {
             Proyectos Realizados
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Descubra algunos de nuestros proyectos más destacados en energías renovables
-            y soluciones tecnológicas implementadas para nuestros clientes.
+            Descubra algunas de las instalaciones domésticas de energía renovable
+            que hemos realizado para nuestros clientes en la Comunidad Valenciana.
           </p>
         </div>
 
