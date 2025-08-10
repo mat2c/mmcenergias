@@ -72,14 +72,14 @@ export default function ContactSection() {
   const contactInfo = [
     {
       icon: MapPin,
-      title: "Dirección",
-      content: "Calle Innovación 123\n08001 Barcelona, España",
+      title: "Zona de Actuación",
+      content: "Castellón y Provincia\nValencia, Alicante",
       color: "energy-green"
     },
     {
       icon: Phone,
       title: "Teléfono",
-      content: "+34 123 456 789",
+      content: "+34 XXX XXX XXX",
       color: "tech-blue"
     },
     {
@@ -97,9 +97,9 @@ export default function ContactSection() {
   ];
 
   const stats = [
-    { number: "150+", label: "Proyectos Completados" },
-    { number: "8+", label: "Años de Experiencia" },
-    { number: "98%", label: "Satisfacción Cliente" },
+    { number: "50+", label: "Instalaciones Realizadas" },
+    { number: "5+", label: "Años de Experiencia" },
+    { number: "100%", label: "Satisfacción Cliente" },
     { number: "24/7", label: "Soporte Técnico" }
   ];
 
@@ -173,11 +173,11 @@ export default function ContactSection() {
                         <SelectValue placeholder="Seleccione un servicio" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="energia-solar">Energía Solar</SelectItem>
-                        <SelectItem value="energia-eolica">Energía Eólica</SelectItem>
-                        <SelectItem value="infraestructura-it">Infraestructura IT</SelectItem>
-                        <SelectItem value="automatizacion">Automatización</SelectItem>
-                        <SelectItem value="consultoria">Consultoría</SelectItem>
+                        <SelectItem value="energia-solar">Paneles Solares Fotovoltaicos</SelectItem>
+                        <SelectItem value="solar-termica">Solar Térmica (Piscinas/ACS)</SelectItem>
+                        <SelectItem value="almacenamiento">Sistemas de Almacenamiento</SelectItem>
+                        <SelectItem value="geotermica">Geotermia</SelectItem>
+                        <SelectItem value="monitorizacion">Monitorización Inteligente</SelectItem>
                         <SelectItem value="mantenimiento">Mantenimiento</SelectItem>
                       </SelectContent>
                     </Select>

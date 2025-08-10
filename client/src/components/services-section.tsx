@@ -11,26 +11,26 @@ export default function ServicesSection() {
   const mainServices = [
     {
       icon: Sun,
-      title: "Energías Renovables",
-      description: "Diseñamos e implementamos sistemas de energía solar, eólica y otras fuentes renovables para maximizar la eficiencia energética y reducir costos operativos.",
+      title: "Instalaciones Solares Domésticas",
+      description: "Especialistas en instalaciones fotovoltaicas y solar térmica para viviendas. Sistemas personalizados que maximizan el ahorro energético y la autonomía de su hogar.",
       color: "energy-green",
       features: [
-        "Instalación de paneles solares",
-        "Sistemas de energía eólica", 
-        "Auditorías energéticas",
-        "Mantenimiento y monitoreo"
+        "Paneles solares fotovoltaicos",
+        "Solar térmica para piscinas", 
+        "Calefacción por aerotermia",
+        "Sistemas de almacenamiento"
       ]
     },
     {
       icon: Cpu,
-      title: "Soluciones IT",
-      description: "Desarrollamos infraestructura tecnológica robusta y sistemas de información que potencian la productividad y competitividad de su empresa.",
+      title: "Sistemas Inteligentes",
+      description: "Monitorización y control avanzado de sus instalaciones energéticas. Tecnología IoT para optimizar el rendimiento y controlar el consumo desde cualquier lugar.",
       color: "tech-blue",
       features: [
-        "Infraestructura de red",
-        "Sistemas de monitoreo",
-        "Automatización industrial", 
-        "Consultoría tecnológica"
+        "Monitorización remota",
+        "Control inteligente",
+        "Automatización del hogar", 
+        "Gestión energética"
       ]
     }
   ];
@@ -38,8 +38,8 @@ export default function ServicesSection() {
   const additionalServices = [
     {
       icon: TrendingUp,
-      title: "Consultoría Energética",
-      description: "Análisis y optimización de consumo energético",
+      title: "Estudios Energéticos",
+      description: "Análisis de viabilidad y optimización del consumo",
       color: "energy-green"
     },
     {
@@ -50,8 +50,8 @@ export default function ServicesSection() {
     },
     {
       icon: Handshake,
-      title: "Soporte 24/7",
-      description: "Asistencia técnica continua para su tranquilidad",
+      title: "Garantía y Soporte",
+      description: "Servicio técnico y garantías extendidas",
       color: "gray-600"
     }
   ];
@@ -64,8 +64,8 @@ export default function ServicesSection() {
             Nuestros Servicios
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Ofrecemos soluciones integrales en energías renovables y tecnología,
-            adaptadas a las necesidades específicas de cada cliente.
+            Ofrecemos soluciones completas en energías renovables domésticas,
+            adaptadas a las necesidades específicas de cada hogar.
           </p>
         </div>
 

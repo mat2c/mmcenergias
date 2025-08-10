@@ -9,11 +9,11 @@ export default function Footer() {
   };
 
   const services = [
-    "Energía Solar",
-    "Energía Eólica", 
-    "Infraestructura IT",
-    "Automatización",
-    "Consultoría"
+    "Paneles Solares",
+    "Solar Térmica", 
+    "Almacenamiento",
+    "Geotermia",
+    "Monitorización"
   ];
 
   const quickLinks = [
@@ -39,8 +39,8 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <h3 className="text-2xl font-bold text-energy-green mb-4">MMC Energías</h3>
             <p className="text-gray-300 mb-6 max-w-md">
-              Especialistas en energías renovables y soluciones IT. Transformamos el futuro
-              energético con tecnología sostenible e innovadora.
+              Especialistas en instalaciones domésticas de energía renovable. Transformamos 
+              su hogar con soluciones sostenibles y eficientes.
             </p>
             <div className="flex space-x-4">
               {socialLinks.map((social, index) => (

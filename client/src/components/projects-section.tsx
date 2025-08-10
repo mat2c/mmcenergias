@@ -13,11 +13,11 @@ export default function ProjectsSection() {
   const getCategoryLabel = (category: string) => {
     const labels: Record<string, string> = {
       "energia-solar": "Energía Solar",
-      "energia-eolica": "Energía Eólica", 
-      "smart-grid": "Smart Grid",
-      "infraestructura-it": "Infraestructura IT",
-      "solar-residencial": "Solar Residencial",
-      "automatizacion": "Automatización"
+      "almacenamiento": "Almacenamiento", 
+      "solar-termica": "Solar Térmica",
+      "geotermica": "Geotérmica",
+      "sistema-combinado": "Sistema Combinado",
+      "monitorizacion": "Monitorización"
     };
     return labels[category] || category;
   };
