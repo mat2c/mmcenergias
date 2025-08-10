@@ -1,5 +1,6 @@
 import { ChevronDown, ArrowRight, Eye } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import heroImage from "@assets/IMG_20191108_185919699_1754856850192.jpg";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -14,8 +15,8 @@ export default function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&h=1380"
-          alt="Modern renewable energy facility"
+          src={heroImage}
+          alt="Instalación solar residencial MMC Energías"
           className="w-full h-full object-cover opacity-20"
         />
       </div>

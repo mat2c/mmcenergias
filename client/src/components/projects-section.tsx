@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import type { Project } from "@shared/schema";
+import { getProjectImage } from "./project-images";
 
 export default function ProjectsSection() {
   const { data: projects, isLoading } = useQuery<Project[]>({
@@ -79,7 +80,7 @@ export default function ProjectsSection() {
               className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2"
             >
               <img
-                src={project.imageUrl}
+                src={getProjectImage(project.category)}
                 alt={project.title}
                 className="w-full h-48 object-cover"
               />
