@@ -18,7 +18,8 @@ export default function ProjectsSection() {
       "solar-termica": "Solar Térmica",
       "geotermica": "Geotérmica",
       "sistema-combinado": "Sistema Combinado",
-      "monitorizacion": "Monitorización"
+      "monitorizacion": "Monitorización",
+      "infraestructura-it": "Infraestructura IT"
     };
     return labels[category] || category;
   };

@@ -85,7 +85,7 @@ export default function ContactSection() {
     {
       icon: Mail,
       title: "Email", 
-      content: "info@mmcenergias.com",
+      content: "mmoavro@gmail.com",
       color: "energy-green"
     },
     {
@@ -178,6 +178,7 @@ export default function ContactSection() {
                         <SelectItem value="almacenamiento">Sistemas de Almacenamiento</SelectItem>
                         <SelectItem value="geotermica">Geotermia</SelectItem>
                         <SelectItem value="monitorizacion">Monitorización Inteligente</SelectItem>
+                        <SelectItem value="infraestructura-it">Servicios IT y Telecomunicaciones</SelectItem>
                         <SelectItem value="mantenimiento">Mantenimiento</SelectItem>
                       </SelectContent>
                     </Select>

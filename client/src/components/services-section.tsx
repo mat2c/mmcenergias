@@ -23,14 +23,14 @@ export default function ServicesSection() {
     },
     {
       icon: Cpu,
-      title: "Sistemas Inteligentes",
-      description: "Monitorización y control avanzado de sus instalaciones energéticas. Tecnología IoT para optimizar el rendimiento y controlar el consumo desde cualquier lugar.",
+      title: "Servicios IT y Telecomunicaciones",
+      description: "Soluciones tecnológicas integrales con más de 20 años de experiencia en redes, sistemas y telecomunicaciones. Desde infraestructura hasta monitorización avanzada.",
       color: "tech-blue",
       features: [
-        "Monitorización remota",
-        "Control inteligente",
-        "Automatización del hogar", 
-        "Gestión energética"
+        "Administración de redes y servidores",
+        "Sistemas de monitorización 24/7",
+        "Infraestructura de telecomunicaciones", 
+        "Soporte técnico especializado"
       ]
     }
   ];

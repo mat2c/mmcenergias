@@ -8,7 +8,7 @@ export default function Navigation() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ["inicio", "servicios", "proyectos", "contacto"];
+      const sections = ["inicio", "servicios", "sobre-nosotros", "proyectos", "contacto"];
       const currentSection = sections.find(section => {
         const element = document.getElementById(section);
         if (element) {
@@ -38,6 +38,7 @@ export default function Navigation() {
   const navItems = [
     { id: "inicio", label: "Inicio" },
     { id: "servicios", label: "Servicios" },
+    { id: "sobre-nosotros", label: "Sobre Nosotros" },
     { id: "proyectos", label: "Proyectos" },
     { id: "contacto", label: "Contacto" },
   ];

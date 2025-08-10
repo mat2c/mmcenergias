@@ -71,9 +71,9 @@ export class MemStorage implements IStorage {
       },
       {
         id: randomUUID(),
-        title: "Monitorización Inteligente",
-        description: "Sistema de monitorización avanzada con sensores IoT para control remoto de producción solar y consumo energético. Optimización automática del sistema.",
-        category: "monitorizacion",
+        title: "Sistema de Monitorización de Red Eléctrica",
+        description: "Implementación de sistema de monitorización 24/7 para infraestructura de red eléctrica. Incluye gestión de incidencias y soporte técnico especializado.",
+        category: "infraestructura-it",
         location: "Cocentaina, Alicante",
         imageUrl: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
         createdAt: new Date(),
