@@ -72,8 +72,8 @@ export default function ContactSection() {
   const contactInfo = [
     {
       icon: MapPin,
-      title: "Zona de Actuación",
-      content: "Castellón y Provincia\nValencia, Alicante",
+      title: "Ubicación",
+      content: "Alcoy, Alicante (03803)\nZona de actuación: Alicante y provincia",
       color: "energy-green"
     },
     {
