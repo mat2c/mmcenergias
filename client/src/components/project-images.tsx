@@ -10,6 +10,7 @@ export const projectImages = {
   "geotermica": geothermalImage,
   "sistema-combinado": solarInstallImage,
   "monitorizacion": batterySystemImage,
+  "infraestructura-it": batterySystemImage,
 };
 
 export function getProjectImage(category: string): string {

@@ -13,15 +13,15 @@ export default function Footer() {
     "Solar Térmica", 
     "Almacenamiento",
     "Geotermia",
-    "Monitorización"
+    "Servicios IT"
   ];
 
   const quickLinks = [
     { label: "Inicio", section: "inicio" },
     { label: "Servicios", section: "servicios" },
+    { label: "Sobre Nosotros", section: "sobre-nosotros" },
     { label: "Proyectos", section: "proyectos" },
-    { label: "Contacto", section: "contacto" },
-    { label: "Blog", href: "#" }
+    { label: "Contacto", section: "contacto" }
   ];
 
   const socialLinks = [
