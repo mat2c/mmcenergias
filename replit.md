@@ -12,6 +12,8 @@ Contact phone: +34 644 43 36 00
 Business location: Alcoy, Alicante (03803)
 Operating areas: Alicante and province
 Professional profile emphasis: Electrical installations certification, avoid pressure-related mentions
+Deployment preference: Self-hosted on Proxmox server instead of paid Replit deployments
+Files prepared for Proxmox deployment: Dockerfile, nginx.conf, deploy scripts, documentation
 
 ## System Architecture
 
